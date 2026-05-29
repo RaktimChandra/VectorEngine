@@ -131,15 +131,15 @@ You should see both models listed.
 Open **PowerShell** and run:
 
 ```powershell
-git clone https://github.com/RaktimChandra/Your-OWN-AI.git
-cd Your-OWN-AI
+git clone https://github.com/RaktimChandra/VectorEngine.git
+cd VectorEngine
 ```
 
 ---
 
 ### Step 5 — Compile the C++ Server
 
-Inside the `Your-OWN-AI` folder, run:
+Inside the `VectorEngine` folder, run:
 
 ```powershell
 g++ -std=c++17 -O2 main.cpp -o db -lws2_32
@@ -268,7 +268,7 @@ curl -X POST http://localhost:8080/doc/ask `
 ## Project Structure
 
 ```
-Your-OWN-AI/
+VectorEngine/
 ├── main.cpp        ← C++ backend (HNSW, KD-Tree, BruteForce, REST API, RAG)
 ├── httplib.h       ← Single-header HTTP server library (cpp-httplib)
 ├── index.html      ← Frontend (PCA scatter plot, chat UI, benchmark)
