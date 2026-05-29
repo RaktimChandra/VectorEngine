@@ -3,7 +3,7 @@
 A fully working **Vector Database** built from scratch in C++ with a web UI.  
 Implements **HNSW**, **KD-Tree**, and **Brute Force** search algorithms side-by-side, plus a **RAG pipeline** powered by a local LLM via Ollama.
 
-> Built as an educational project to show how production vector databases like Pinecone, Weaviate, and Chroma actually work under the hood.
+> Built by **RaktimChandra** as an educational project to show how production vector databases like Pinecone, Weaviate, and Chroma actually work under the hood.
 
 ---
 
@@ -131,17 +131,15 @@ You should see both models listed.
 Open **PowerShell** and run:
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/VectorDB.git
-cd VectorDB
+git clone https://github.com/RaktimChandra/Your-OWN-AI.git
+cd Your-OWN-AI
 ```
-
-*(Replace `YOUR_USERNAME` with the actual GitHub username)*
 
 ---
 
 ### Step 5 — Compile the C++ Server
 
-Inside the `VectorDB` folder, run:
+Inside the `Your-OWN-AI` folder, run:
 
 ```powershell
 g++ -std=c++17 -O2 main.cpp -o db -lws2_32
@@ -270,7 +268,7 @@ curl -X POST http://localhost:8080/doc/ask `
 ## Project Structure
 
 ```
-VectorDB/
+Your-OWN-AI/
 ├── main.cpp        ← C++ backend (HNSW, KD-Tree, BruteForce, REST API, RAG)
 ├── httplib.h       ← Single-header HTTP server library (cpp-httplib)
 ├── index.html      ← Frontend (PCA scatter plot, chat UI, benchmark)
